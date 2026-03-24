@@ -2,6 +2,14 @@
 
 A full-stack bakery e-commerce web application with customer shopping features and admin dashboard for managing products, orders, and reviews.
 
+## 📄 Abstract
+
+The Bakery Management System is a full-stack web application designed to digitize and simplify bakery operations for both customers and administrators. The system provides an intuitive customer interface for browsing products, filtering by category and dietary preferences, placing orders, tracking order history, and submitting product reviews. In parallel, it offers a secure admin panel for managing product inventory, monitoring and updating order status, moderating customer reviews, and accessing dashboard-level operational insights.
+
+The application is built using HTML, CSS, and JavaScript on the frontend, with Node.js and Express.js powering the backend services. MySQL is used as the relational database, and Sequelize ORM is used for model management and data access. Authentication and authorization are implemented using JWT and role-based access control to separate user and admin capabilities securely.
+
+Overall, the project demonstrates a practical, modular, and scalable approach to developing an e-commerce management platform tailored to bakery workflows, while maintaining usability, data consistency, and secure access to critical business functions.
+
 ## ✨ Features
 
 ### Customer Features
